@@ -1,0 +1,7 @@
+{
+  "name": "json-formatter-validator",
+  "title": "JSON Formatter Validator",
+  "description": "Parses, formats, and validates JSON input.",
+  "kind": "web",
+  "index": 77
+}
